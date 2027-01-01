@@ -1,4 +1,4 @@
-$llvm_version = "21.1.7"
+$llvm_version = "23.1.4"
 
 # Check if scoop is installed
 if (!(Get-Command "scoop" -errorAction SilentlyContinue)) {
